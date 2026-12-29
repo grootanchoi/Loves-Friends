@@ -1,0 +1,31 @@
+name: love_and_friend
+description: 'Ứng dụng hẹn hò và kết bạn Love & Friend.'
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ^3.14.4
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.5.6
+  supabase_flutter: ^2.18.6
+  image_picker: ^1.2.4
+  material_ui: ^1.14.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/photos/
+  fonts:
+    - family: DM Sans
+      fonts:
+        - asset: assets/fonts/DMSans.ttf
+          weight: 400
+    - family: Lora
+      fonts:
+        - asset: assets/fonts/Lora.ttf
+        - asset: assets/fonts/LoraItalic.ttf
+          style: italic
