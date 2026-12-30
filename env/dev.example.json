@@ -1,0 +1,9 @@
+{
+  "APP_ENV": "dev",
+  "SUPABASE_URL": "",
+  "SUPABASE_PUBLISHABLE_KEY": "",
+  "AUTH_REDIRECT_URL": "vn.loveandfriend://login-callback",
+  "ENABLE_GOOGLE_SIGN_IN": false,
+  "ENABLE_APPLE_SIGN_IN": false,
+  "SENTRY_DSN": ""
+}

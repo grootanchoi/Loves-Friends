@@ -1,0 +1,340 @@
+{
+  "@@locale": "vi",
+  "appTitle": "Love & Friend",
+  "navDiscover": "Khám phá",
+  "navConnections": "Kết nối",
+  "navMessages": "Tin nhắn",
+  "navProfile": "Hồ sơ",
+  "matchDialogTitle": "Hai bạn đã tương hợp!",
+  "matchDialogBody": "Bạn và {name} đã thích nhau.",
+  "@matchDialogBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "matchDialogKeepExploring": "Khám phá tiếp",
+  "matchDialogMessage": "Nhắn tin",
+  "likeSent": "Đã gửi lượt thích cho {name}.",
+  "@likeSent": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "updateFailed": "Chưa thể cập nhật. Vui lòng thử lại.",
+  "profileSaved": "Đã lưu hồ sơ {name}.",
+  "@profileSaved": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "profileUnsaved": "Đã bỏ lưu hồ sơ.",
+  "loadDataFailed": "Chưa tải được dữ liệu.",
+  "retry": "Thử lại",
+  "myProfileTitle": "Hồ sơ của tôi",
+  "editProfile": "Chỉnh sửa hồ sơ",
+  "demoModeNotice": "Chế độ trải nghiệm · Hồ sơ mẫu và tin nhắn được lưu trên thiết bị.",
+  "signOut": "Đăng xuất",
+  "authInvalidCredentials": "Nhập email hợp lệ và mật khẩu từ 8 ký tự.",
+  "authConfirmEmailNotice": "Hãy xác nhận email rồi đăng nhập.",
+  "authConnectionError": "Chưa thể kết nối. Hãy thử lại.",
+  "authCreateAccount": "Tạo tài khoản",
+  "authWelcomeBack": "Chào bạn trở lại",
+  "authEmailLabel": "Email",
+  "authPasswordLabel": "Mật khẩu",
+  "authProcessing": "Đang xử lý…",
+  "authSignIn": "Đăng nhập",
+  "authHaveAccountSignIn": "Đã có tài khoản? Đăng nhập",
+  "authNoAccountSignUp": "Chưa có tài khoản? Đăng ký",
+  "createProfileTitle": "Tạo hồ sơ của bạn",
+  "editProfileTitle": "Chỉnh sửa hồ sơ",
+  "pickAvatar": "Chọn ảnh đại diện",
+  "fieldName": "Tên hiển thị",
+  "fieldAge": "Tuổi",
+  "fieldCity": "Thành phố",
+  "fieldMode": "Tôi muốn",
+  "modeBoth": "Hẹn hò và kết bạn",
+  "modeDate": "Hẹn hò",
+  "modeFriend": "Kết bạn",
+  "fieldJob": "Nghề nghiệp",
+  "fieldBio": "Giới thiệu",
+  "fieldInterests": "Sở thích, cách nhau bằng dấu phẩy",
+  "fieldPrompt": "Cuộc hẹn lý tưởng",
+  "validationRequired": "vui lòng nhập {field}",
+  "@validationRequired": {
+    "placeholders": {
+      "field": {
+        "type": "String"
+      }
+    }
+  },
+  "validationAgeRange": "Tuổi từ 18 đến 100",
+  "validationMaxInterests": "Chọn tối đa 8 sở thích",
+  "photoTooLarge": "Chọn ảnh nhỏ hơn 3 MB.",
+  "photoOpenError": "Chưa mở được ảnh. Hãy thử lại.",
+  "saveProfileError": "Chưa thể lưu hồ sơ. Kiểm tra kết nối và ảnh đã chọn.",
+  "saving": "Đang lưu…",
+  "saveProfile": "Lưu hồ sơ",
+  "filtersTitle": "Bộ lọc khám phá",
+  "filtersAgeRange": "Độ tuổi · {min} – {max}",
+  "@filtersAgeRange": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "filtersSameCity": "Cùng thành phố với tôi",
+  "filtersApply": "Áp dụng bộ lọc",
+  "filterButton": "Bộ lọc",
+  "discoverEmptyTitle": "Đã xem hết hồ sơ phù hợp",
+  "discoverChangeFilters": "Đổi bộ lọc",
+  "discoverResetSkipped": "Xem lại người đã bỏ qua",
+  "discoverResetError": "Chưa thể tải lại hồ sơ.",
+  "badgeFindingFriends": "Tìm bạn mới",
+  "badgeLookingToDate": "Muốn hẹn hò",
+  "actionPass": "Bỏ qua",
+  "actionLike": "Thích",
+  "actionSave": "Lưu",
+  "actionSaved": "Đã lưu",
+  "profileDetailsTooltip": "Chi tiết hồ sơ",
+  "sectionAboutLabel": "GIỚI THIỆU",
+  "aboutPerson": "Về {name}",
+  "@aboutPerson": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "sectionInterests": "Sở thích",
+  "sectionIdealDateLabel": "CUỘC HẸN LÝ TƯỞNG",
+  "tabSavedCount": "Đã lưu ({count})",
+  "@tabSavedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tabMatchedCount": "Tương hợp ({count})",
+  "@tabMatchedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "emptyInboxTitle": "Chưa có cuộc trò chuyện",
+  "emptySavedTitle": "Chưa lưu hồ sơ nào",
+  "emptyMatchedTitle": "Chưa có tương hợp",
+  "emptySavedSubtitle": "Nhấn Lưu trên hồ sơ bạn muốn xem lại.",
+  "emptyMatchedSubtitle": "Khi hai người cùng thích nhau, bạn có thể bắt đầu trò chuyện.",
+  "openConversation": "Mở cuộc trò chuyện",
+  "unsaveProfile": "Bỏ lưu hồ sơ",
+  "chatLoadError": "Chưa tải được tin nhắn.",
+  "chatSendError": "Chưa gửi được tin nhắn. Hãy thử lại.",
+  "chatEmptyPrompt": "Gửi lời chào tới {name}",
+  "@chatEmptyPrompt": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "chatRetryLabel": "{error} Thử lại",
+  "@chatRetryLabel": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "chatInputHint": "Viết tin nhắn…",
+  "chatSendTooltip": "Gửi tin nhắn",
+  "chatStatusSending": "Đang gửi…",
+  "chatStatusFailed": "Gửi lỗi · Nhấn để gửi lại",
+  "chatLoadingOlder": "Đang tải tin nhắn cũ hơn…",
+  "notMatchedError": "Chưa có kết nối.",
+  "rateLimitLikes": "Bạn đã đạt giới hạn 100 lượt thích trong 24 giờ. Hãy quay lại sau nhé.",
+  "rateLimitMessages": "Bạn gửi tin nhắn quá nhanh (tối đa 30 tin/phút). Vui lòng chờ một lát.",
+  "safetyActionsTooltip": "Tùy chọn an toàn",
+  "safetyBlockUser": "Chặn người dùng",
+  "safetyReportUser": "Báo cáo người dùng",
+  "safetyUnmatchUser": "Hủy kết nối",
+  "safetyBlockConfirmTitle": "Chặn {name}?",
+  "@safetyBlockConfirmTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "safetyBlockConfirmBody": "Hai bạn sẽ không còn nhìn thấy nhau, tương hợp hiện tại sẽ bị hủy và không thể nhắn tin.",
+  "safetyUnmatchConfirmTitle": "Hủy kết nối với {name}?",
+  "@safetyUnmatchConfirmTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "safetyUnmatchConfirmBody": "Cuộc trò chuyện sẽ bị ẩn và hai bạn sẽ không thể tiếp tục nhắn tin cho nhau.",
+  "safetyBlockedNotice": "Đã chặn {name}.",
+  "@safetyBlockedNotice": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "safetyReportedNotice": "Đã gửi báo cáo và chặn {name}.",
+  "@safetyReportedNotice": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "safetyUnmatchedNotice": "Đã hủy kết nối với {name}.",
+  "@safetyUnmatchedNotice": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "safetyActionError": "Chưa thể thực hiện. Vui lòng thử lại.",
+  "cancel": "Hủy",
+  "confirm": "Xác nhận",
+  "reportTitle": "Báo cáo {name}",
+  "@reportTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "reportSubtitle": "Báo cáo sẽ được ghi nhận để kiểm duyệt và tự động chặn người này.",
+  "reportReasonSpam": "Spam hoặc quảng cáo",
+  "reportReasonFake": "Hồ sơ giả mạo",
+  "reportReasonHarassment": "Quấy rối hoặc xúc phạm",
+  "reportReasonInappropriatePhoto": "Ảnh không phù hợp",
+  "reportReasonUnderage": "Nghi ngờ dưới 18 tuổi",
+  "reportReasonOther": "Lý do khác",
+  "reportNoteHint": "Mô tả thêm (không bắt buộc)",
+  "reportSubmit": "Gửi báo cáo",
+  "blockedListTitle": "Danh sách đã chặn",
+  "blockedListEmpty": "Bạn chưa chặn ai.",
+  "unblockAction": "Bỏ chặn",
+  "unblockedNotice": "Đã bỏ chặn {name}.",
+  "@unblockedNotice": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteAccountTitle": "Xóa tài khoản",
+  "deleteAccountStep1Title": "Xóa vĩnh viễn tài khoản của bạn?",
+  "deleteAccountStep1Body": "Toàn bộ hồ sơ, ảnh đại diện, tương hợp, tin nhắn và dữ liệu liên quan sẽ bị xóa vĩnh viễn và không thể khôi phục.",
+  "deleteAccountContinue": "Tiếp tục",
+  "deleteAccountStep2Title": "Xác nhận lần cuối",
+  "deleteAccountStep2Check": "Tôi hiểu rằng mọi dữ liệu và ảnh của tôi sẽ bị xóa vĩnh viễn.",
+  "deleteAccountConfirmButton": "Xóa tài khoản vĩnh viễn",
+  "deleteAccountSuccess": "Tài khoản và dữ liệu đã được xóa.",
+  "deleteAccountError": "Chưa thể xóa tài khoản. Vui lòng thử lại.",
+  "communityGuidelinesTitle": "Quy tắc cộng đồng",
+  "termsAndPrivacyTitle": "Điều khoản & Chính sách quyền riêng tư",
+  "authAcceptLegalPrefix": "Tôi đồng ý với ",
+  "authAcceptLegalAnd": " và ",
+  "authMustAcceptLegal": "Vui lòng đồng ý với Quy tắc cộng đồng và Điều khoản trước khi đăng ký.",
+  "profileSafetySection": "An toàn & Pháp lý",
+  "authForgotPassword": "Quên mật khẩu?",
+  "forgotPasswordTitle": "Quên mật khẩu",
+  "forgotPasswordSubtitle": "Nhập email tài khoản để nhận liên kết đặt lại mật khẩu.",
+  "forgotPasswordSend": "Gửi liên kết đặt lại",
+  "forgotPasswordSent": "Đã gửi email đặt lại mật khẩu. Hãy kiểm tra hộp thư và mở liên kết để tiếp tục.",
+  "resetPasswordTitle": "Đặt mật khẩu mới",
+  "resetPasswordNewLabel": "Mật khẩu mới (tối thiểu 8 ký tự)",
+  "resetPasswordConfirmLabel": "Nhập lại mật khẩu mới",
+  "resetPasswordMismatch": "Mật khẩu nhập lại không khớp.",
+  "resetPasswordSubmit": "Cập nhật mật khẩu",
+  "resetPasswordSuccess": "Đã cập nhật mật khẩu thành công.",
+  "authOrContinueWith": "Hoặc tiếp tục với",
+  "authSignInGoogle": "Tiếp tục với Google",
+  "authSignInApple": "Tiếp tục với Apple",
+  "authErrorInvalidCredentials": "Email hoặc mật khẩu không đúng.",
+  "authErrorEmailNotConfirmed": "Email chưa được xác nhận. Vui lòng kiểm tra hộp thư.",
+  "authErrorUserExists": "Email này đã được đăng ký.",
+  "authErrorWeakPassword": "Mật khẩu quá yếu. Vui lòng chọn mật khẩu mạnh hơn (tối thiểu 8 ký tự).",
+  "authErrorRateLimited": "Thao tác quá nhanh. Vui lòng thử lại sau ít phút.",
+  "authErrorUnknown": "Xác thực không thành công. Vui lòng thử lại.",
+  "fieldBirthDate": "Ngày sinh",
+  "birthDateSelectHint": "Chọn ngày sinh (từ 18 tuổi trở lên)",
+  "birthDateAgePreview": "{date} · {age} tuổi",
+  "@birthDateAgePreview": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "age": {
+        "type": "int"
+      }
+    }
+  },
+  "validationBirthDateRequired": "Vui lòng chọn ngày sinh (từ 18 đến 100 tuổi)",
+  "notificationSettingsTitle": "Cài đặt thông báo",
+  "notifyMatchesTitle": "Thông báo tương hợp mới",
+  "notifyMatchesSubtitle": "Nhận thông báo khi hai bạn thích nhau",
+  "notifyMessagesTitle": "Thông báo tin nhắn mới",
+  "notifyMessagesSubtitle": "Nhận thông báo khi có tin nhắn đến",
+  "hidePreviewTitle": "Ẩn nội dung tin nhắn trên màn hình khóa",
+  "hidePreviewSubtitle": "Chỉ hiện \"Bạn có tin nhắn mới\" để bảo vệ quyền riêng tư",
+  "filtersDistanceLimit": "Bán kính tối đa",
+  "filtersDistanceUnlimited": "Không giới hạn",
+  "filtersDistanceKm": "Trong vòng {km} km",
+  "@filtersDistanceKm": {
+    "placeholders": {
+      "km": {
+        "type": "int"
+      }
+    }
+  },
+  "updateApproxLocation": "Cập nhật vị trí xấp xỉ (~1 km)",
+  "updateApproxLocationSuccess": "Đã cập nhật vị trí xấp xỉ để gợi ý gần bạn.",
+  "updateApproxLocationDenied": "Chưa được cấp quyền vị trí hoặc dịch vụ vị trí đang tắt.",
+  "activeNow": "Đang hoạt động",
+  "activeMinutesAgo": "Hoạt động {minutes} phút trước",
+  "@activeMinutesAgo": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "activeHoursAgo": "Hoạt động {hours} giờ trước",
+  "@activeHoursAgo": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "activeDaysAgo": "Hoạt động {days} ngày trước",
+  "@activeDaysAgo": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  }
+}

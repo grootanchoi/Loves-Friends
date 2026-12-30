@@ -1,0 +1,27 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "DAMH Android",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart",
+      "deviceId": "emulator-5554",
+      "toolArgs": ["--dart-define-from-file=env/dev.json"]
+    },
+    {
+      "name": "DAMH Chrome",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart",
+      "deviceId": "chrome",
+      "toolArgs": ["--dart-define-from-file=env/dev.json"]
+    }
+  ],
+  "compounds": [
+    {
+      "name": "DAMH Android + Chrome",
+      "configurations": ["DAMH Android", "DAMH Chrome"]
+    }
+  ]
+}

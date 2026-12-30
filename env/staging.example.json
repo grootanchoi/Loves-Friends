@@ -1,0 +1,10 @@
+{
+  "APP_ENV": "staging",
+  "SUPABASE_URL": "https://YOUR_STAGING_PROJECT.supabase.co",
+  "SUPABASE_PUBLISHABLE_KEY": "YOUR_STAGING_PUBLISHABLE_KEY",
+  "AUTH_REDIRECT_URL": "vn.loveandfriend://login-callback",
+  "ENABLE_GOOGLE_SIGN_IN": false,
+  "ENABLE_APPLE_SIGN_IN": false,
+  "SENTRY_DSN": ""
+}
+
