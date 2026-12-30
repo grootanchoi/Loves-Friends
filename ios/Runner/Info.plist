@@ -8,6 +8,10 @@
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>NSPhotoLibraryUsageDescription</key>
     <string>Chọn ảnh đại diện cho hồ sơ Love &amp; Friend.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Chụp ảnh đại diện mới cho hồ sơ Love &amp; Friend.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Love &amp; Friend sử dụng vị trí xấp xỉ để gợi ý người ở gần bạn. Tọa độ chính xác không bao giờ được chia sẻ.</string>
     <key>CFBundleDisplayName</key>
 	<string>Love &amp; Friend</string>
 	<key>CFBundleExecutable</key>
@@ -26,6 +30,19 @@
 	<string>????</string>
 	<key>CFBundleVersion</key>
 	<string>$(FLUTTER_BUILD_NUMBER)</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLName</key>
+			<string>vn.loveandfriend</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>vn.loveandfriend</string>
+			</array>
+		</dict>
+	</array>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>UIApplicationSceneManifest</key>

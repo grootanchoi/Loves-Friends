@@ -1,49 +1,7 @@
-class Person {
-  const Person(
-    this.id,
-    this.name,
-    this.age,
-    this.photo,
-    this.bio,
-    this.interests, {
-    this.city = 'TP. Hồ Chí Minh',
-    this.job = '',
-    this.prompt = '',
-    this.mode = 'both',
-    this.km,
-  });
-  final String id, name, photo, bio, city, job, prompt, mode;
-  final int age;
-  final int? km;
-  final List<String> interests;
-  factory Person.fromMap(Map<String, dynamic> m) => Person(
-    m['id'],
-    m['name'],
-    m['age'],
-    m['photo'],
-    m['bio'],
-    List<String>.from(m['interests']),
-    city: m['city'],
-    job: m['job'],
-    prompt: m['prompt'],
-    mode: m['mode'],
-    km: m['km'],
-  );
-  Map<String, dynamic> toMap() => {
-    'id': id,
-    'name': name,
-    'age': age,
-    'photo': photo,
-    'bio': bio,
-    'city': city,
-    'job': job,
-    'prompt': prompt,
-    'interests': interests,
-    'mode': mode,
-  };
-}
+import 'enums.dart';
+import 'person.dart';
 
-const people = [
+const demoPeople = [
   Person(
     'mai',
     'Minh Anh',
@@ -66,7 +24,7 @@ const people = [
     km: 5,
     job: 'Lập trình viên',
     prompt: 'Một buổi sáng chạy bộ ven sông và hai ly cà phê sữa.',
-    mode: 'date',
+    mode: ProfileMode.date,
   ),
   Person(
     'linh',
@@ -89,7 +47,7 @@ const people = [
     km: 4,
     job: 'Sản xuất âm nhạc',
     prompt: 'Đi nghe một ban nhạc indie diễn live.',
-    mode: 'friend',
+    mode: ProfileMode.friend,
   ),
   Person(
     'mia',
@@ -114,6 +72,7 @@ const people = [
     prompt: 'Đổi cho nhau hai cuốn sách yêu thích.',
   ),
 ];
+
 const demoMe = Person(
   'me',
   'An',
@@ -124,18 +83,5 @@ const demoMe = Person(
   job: 'Sáng tạo nội dung',
   prompt: 'Cùng khám phá một góc phố mới.',
 );
-const demoLikesMe = {'mai', 'alex', 'mia'};
 
-class ChatLine {
-  const ChatLine(this.text, this.mine, this.time);
-  final String text;
-  final bool mine;
-  final DateTime time;
-  Map<String, dynamic> toMap() => {
-    'body': text,
-    'mine': mine,
-    'time': time.toIso8601String(),
-  };
-  factory ChatLine.fromMap(Map<String, dynamic> m) =>
-      ChatLine(m['body'], m['mine'], DateTime.parse(m['time']).toLocal());
-}
+const demoLikesMe = {'mai', 'alex', 'mia'};

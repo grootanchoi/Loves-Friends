@@ -1,0 +1,9 @@
+{
+  "APP_ENV": "prod",
+  "SUPABASE_URL": "https://YOUR_PROD_PROJECT.supabase.co",
+  "SUPABASE_PUBLISHABLE_KEY": "YOUR_PROD_PUBLISHABLE_KEY",
+  "AUTH_REDIRECT_URL": "https://loveandfriend.vn/login-callback",
+  "ENABLE_GOOGLE_SIGN_IN": true,
+  "ENABLE_APPLE_SIGN_IN": true,
+  "SENTRY_DSN": "https://YOUR_SENTRY_DSN@o0.ingest.sentry.io/0"
+}
