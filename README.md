@@ -1,6 +1,6 @@
 # Love & Friend
 
-Ứng dụng kết bạn và hẹn hò xây dựng bằng **Flutter/Dart** (Android, iOS, Web) và **Supabase** (PostgreSQL + RLS + Realtime + Storage Private + Edge Functions), hỗ trợ đầy đủ **chế độ demo offline** để chạy thử ngay không cần máy chủ.
+Ứng dụng kết bạn và hẹn hò xây dựng bằng **Flutter/Dart** (Android, iOS, Web) và **Supabase** (PostgreSQL + RLS + Realtime + Storage Private + Edge Functions). Ứng dụng dùng Supabase khi chạy với cấu hình môi trường; chế độ demo offline chỉ bật khi được yêu cầu rõ ràng.
 
 ## Kiến trúc hệ thống
 
@@ -23,17 +23,17 @@ flowchart LR
 - Chọn chế độ **Demo** hoặc **Supabase** tại duy nhất một nơi trong [repository_providers.dart](lib/data/repositories/repository_providers.dart) (`buildRepositoryOverrides`), không có nhánh `if (online)` trong UI.
 - Toàn bộ chuỗi giao diện tách ra đa ngôn ngữ tại `lib/l10n/` (`app_vi.arb`, `app_en.arb`).
 
-## 1. Chạy chế độ demo (offline)
+## 1. Chạy chế độ demo (offline, tùy chọn)
 
 Dự án phát triển trên Flutter 3.50.4 / Dart 3.14.4:
 
 ```sh
 flutter pub get
 flutter gen-l10n
-flutter run
+flutter run --dart-define=DEMO_MODE=true
 ```
 
-Chạy trên Web: `flutter run -d chrome`. Khi không cấu hình `SUPABASE_URL`, ứng dụng chạy trực tiếp với 6 hồ sơ mẫu, lưu dữ liệu cục bộ trên thiết bị và mô phỏng phân trang, tương hợp, hộp thư chưa đọc, chặn/báo cáo và xóa tài khoản cục bộ.
+Chạy trên Web: `flutter run -d chrome --dart-define=DEMO_MODE=true`. Ứng dụng chạy với 6 hồ sơ mẫu, lưu dữ liệu cục bộ trên thiết bị và mô phỏng phân trang, tương hợp, hộp thư chưa đọc, chặn/báo cáo và xóa tài khoản cục bộ. Nếu không có cấu hình Supabase hoặc cờ demo, ứng dụng dừng với lỗi cấu hình thay vì tự động vào demo.
 
 ## 2. Cấu hình môi trường (`--dart-define-from-file`)
 
@@ -48,7 +48,7 @@ cp env/prod.example.json env/prod.json
 Chạy theo môi trường:
 
 ```sh
-flutter run --dart-define-from-file=env/dev.json
+flutter run -d emulator-5554 --no-enable-impeller --dart-define-from-file=env/dev.json
 ```
 
 Các biến hỗ trợ: `APP_ENV`, `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY`, `AUTH_REDIRECT_URL`, `ENABLE_GOOGLE_SIGN_IN`, `ENABLE_APPLE_SIGN_IN`, `SENTRY_DSN` (để trống `SENTRY_DSN` sẽ tắt Sentry).

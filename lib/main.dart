@@ -22,6 +22,14 @@ Future<void> main() async {
   );
 
   final config = AppConfig.fromEnvironment();
+  if (!config.hasSupabaseConfig && !config.demoMode) {
+    throw StateError(
+      'Supabase is not configured. Run with '
+      '--dart-define-from-file=env/dev.json, or explicitly enable offline '
+      'demo mode with --dart-define=DEMO_MODE=true.',
+    );
+  }
+
   SupabaseClient? db;
   if (config.hasSupabaseConfig) {
     await Supabase.initialize(

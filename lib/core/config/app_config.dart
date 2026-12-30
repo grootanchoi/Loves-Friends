@@ -9,6 +9,7 @@ class AppConfig {
     this.enableAppleSignIn = false,
     this.sentryDsn = '',
     this.appEnv = 'dev',
+    this.demoMode = false,
   });
 
   static const String defaultAuthRedirectUrl =
@@ -25,6 +26,7 @@ class AppConfig {
     enableAppleSignIn: bool.fromEnvironment('ENABLE_APPLE_SIGN_IN'),
     sentryDsn: String.fromEnvironment('SENTRY_DSN'),
     appEnv: String.fromEnvironment('APP_ENV', defaultValue: 'dev'),
+    demoMode: bool.fromEnvironment('DEMO_MODE'),
   );
 
   final String supabaseUrl;
@@ -34,6 +36,7 @@ class AppConfig {
   final bool enableAppleSignIn;
   final String sentryDsn;
   final String appEnv;
+  final bool demoMode;
 
   bool get hasSupabaseConfig =>
       supabaseUrl.isNotEmpty && supabasePublishableKey.isNotEmpty;
